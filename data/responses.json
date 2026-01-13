@@ -1,0 +1,5 @@
+{
+  "greeting": ["Hello!", "Hi there!", "Hey! How can I help?"],
+  "password_reset": ["You can reset your password by clicking on 'Forgot Password'.", "Follow the reset link to change your password."],
+  "goodbye": ["Goodbye!", "See you later!", "Have a nice day!"]
+}

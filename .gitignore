@@ -1,0 +1,17 @@
+# Virtual environments
+chatbot_env/
+rasa_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Rasa
+.rasa/
+models/*.tar.gz
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store

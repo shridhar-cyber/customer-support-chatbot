@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "good morning", "hey"],
+      "responses": ["Hello! How can I help you?", "Hi there! What can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "later"],
+      "responses": ["Goodbye!", "See you later!", "Have a great day!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thx"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime!"]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["what are your hours", "opening hours", "when are you open"],
+      "responses": ["We are open 9am-6pm Monday to Friday."]
+    },
+    {
+      "tag": "payment",
+      "patterns": ["do you accept credit cards", "payment methods", "how can I pay"],
+      "responses": ["We accept credit cards, debit cards, and PayPal."]
+    }
+  ]
+}
